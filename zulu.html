@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zulu - Southern African History</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fce2b6;
+      color: #3a2b1d;
+      margin: 0;
+    }
+
+    /* Smooth falling spear animation */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('spear.png');
+      background-repeat: repeat;
+      background-size: 60px;
+      opacity: 0.08;
+      z-index: -1;
+      animation: floatSpears 10s linear infinite;
+    }
+
+    @keyframes floatSpears {
+      0% { background-position: 0 0; }
+      100% { background-position: 0 100%; }
+    }
+
+    header {
+      background-color: #d87c3a;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header img { height: 50px; }
+
+    nav {
+      background-color: #fddca8;
+      padding: 10px 0;
+      text-align: center;
+      border-bottom: 3px solid #d87c3a;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #3a2b1d;
+      font-weight: bold;
+    }
+
+    nav a:hover { color: #a14a00; }
+
+    .content {
+      padding: 30px 20px;
+      max-width: 800px;
+      margin: auto;
+      background-color: #fff4dd;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(58, 43, 29, 0.2);
+    }
+
+    h2, h3 { color: #3a2b1d; }
+    p { text-align: justify; line-height: 1.6; }
+    hr { border: none; height: 3px; background-color: #d87c3a; margin: 0; }
+
+    /* Music controls style */
+    .music-controls {
+      text-align: center;
+      margin: 15px 0;
+    }
+
+    .music-controls button {
+      background-color: #d87c3a;
+      color: #fff;
+      border: none;
+      padding: 8px 15px;
+      margin: 0 5px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .music-controls button:hover {
+      background-color: #a14a00;
+    }
+
+    .music-controls label {
+      font-weight: bold;
+      color: #3a2b1d;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+
+    .music-controls input[type="range"] {
+      vertical-align: middle;
+      cursor: pointer;
+      margin-left: 5px;
+      width: 100px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="him.png" alt="Website Logo"></a>
+  </header>
+  <hr>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="articles.html">Articles</a> |
+    <a href="images.html">Images</a> |
+    <a href="books.html">Books</a> |
+    <a href="quotes.html">Quotes</a> |
+    <a href="dictionary.html">Dictionary</a>
+  </nav>
+  
+  <!-- Music controls -->
+  <div class="music-controls">
+    <audio id="bgMusic" loop muted>
+      <source src="zulu.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <button onclick="document.getElementById('bgMusic').play()">▶ Play Music</button>
+    <button onclick="document.getElementById('bgMusic').pause()">⏸ Pause Music</button>
+    <label for="volumeControl">Volume:</label>
+    <input 
+      type="range" 
+      id="volumeControl" 
+      min="0" max="1" step="0.01" value="1" 
+      onchange="document.getElementById('bgMusic').volume = this.value"
+    />
+  </div>
+
+  <div class="content">
+    <h2 style="text-align:center;"><u>Zulu History</u></h2>
+    <p>The Zulu are one of the most well-known ethnic groups in Southern Africa, primarily located in the province of KwaZulu-Natal, South Africa. Their origins trace back to the Nguni-speaking peoples who migrated southwards from Central and East Africa many centuries ago. The Zulu identity began to take shape in the late 17th and early 18th centuries when small clans merged under local leaders.</p>
+
+    <h3 style="text-align:center;"><u>The Rise of Shaka Zulu</u></h3>
+    <p>The transformation of the Zulu from a small clan into a powerful kingdom occurred in the early 19th century under the leadership of King Shaka Zulu. Shaka implemented revolutionary military tactics, such as the short stabbing spear (iklwa) and disciplined regimental formations. His leadership not only expanded Zulu territory but also centralized authority, creating one of the most formidable pre-colonial African states.</p>
+
+    <h3 style="text-align:center;"><u>Culture and Traditions</u></h3>
+    <p>The Zulu are known for their vibrant cultural practices, including traditional beadwork, music, and dance. Ceremonial dances, often accompanied by rhythmic drumming, play a central role in celebrations such as weddings and harvest festivals. The Zulu language, isiZulu, is one of South Africa’s 11 official languages and is widely spoken across the country.</p>
+
+    <h3 style="text-align:center;"><u>Colonial Encounters</u></h3>
+    <p>In the late 19th century, the Zulu Kingdom faced British colonial expansion, culminating in the Anglo-Zulu War of 1879. Despite early victories such as the famous Battle of Isandlwana, the Zulu were eventually defeated and their kingdom dismantled. Nevertheless, Zulu identity remained strong, adapting to new political realities while preserving cultural heritage.</p>
+
+    <h3 style="text-align:center;"><u>Zulu Society Today</u></h3>
+    <p>Today, the Zulu people continue to play an influential role in South African society. Their traditions, music, and historical legacy are celebrated globally, and KwaZulu-Natal remains a hub of cultural tourism. Annual events such as the Reed Dance and King’s Shaka Day attract visitors from around the world.</p>
+  </div>
+
+  <footer style="background-color: #d87c3a; color: #2c1a0f; text-align: center; padding: 20px; border-top: 3px solid #3a2b1d;">
+    <p>&copy; 2025 The Rich History of the Southern Africans. All rights reserved.</p>
+    <p>
+      <a href="contact.html" style="color: #2c1a0f; text-decoration: none; font-weight: bold;">Contact</a> |
+      <a href="about.html" style="color: #2c1a0f; text-decoration: none; font-weight: bold;">Student Number : <b>40107355</b></a>
+    </p>
+  </footer>
+
+  <script>
+    // Unmute music on first user interaction so autoplay with sound works on some browsers
+    document.body.addEventListener('click', () => {
+      const music = document.getElementById('bgMusic');
+      if(music.muted) {
+        music.muted = false;
+        music.play();
+      }
+    }, { once: true });
+  </script>
+</body>
+</html>

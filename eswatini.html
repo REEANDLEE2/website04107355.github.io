@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Eswatini - Southern African History</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fce2b6;
+      color: #3a2b1d;
+      margin: 0;
+    }
+
+    header {
+      background-color: #d87c3a;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header img {
+      height: 50px;
+    }
+
+    nav {
+      background-color: #fddca8;
+      padding: 10px 0;
+      text-align: center;
+      border-bottom: 3px solid #d87c3a;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #3a2b1d;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #a14a00;
+    }
+
+    .content {
+      padding: 30px 20px;
+      max-width: 800px;
+      margin: auto;
+      background-color: #fff4dd;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(58, 43, 29, 0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #3a2b1d;
+      font-size: 28px;
+    }
+
+    h3 {
+      text-align: center;
+      color: #3a2b1d;
+      text-decoration: underline;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    hr {
+      border: none;
+      height: 3px;
+      background-color: #d87c3a;
+      margin: 0;
+    }
+
+    /* Music controls style */
+    .music-controls {
+      text-align: center;
+      margin: 15px 0;
+    }
+
+    .music-controls button {
+      background-color: #d87c3a;
+      color: #fff;
+      border: none;
+      padding: 8px 15px;
+      margin: 0 5px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .music-controls button:hover {
+      background-color: #a14a00;
+    }
+
+    .music-controls label {
+      font-weight: bold;
+      color: #3a2b1d;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+
+    .music-controls input[type="range"] {
+      vertical-align: middle;
+      cursor: pointer;
+      margin-left: 5px;
+      width: 100px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="him.png" alt="Website Logo" /></a>
+  </header>
+  <hr />
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="articles.html">Articles</a> |
+    <a href="images.html">Images</a> |
+    <a href="books.html">Books</a> |
+    <a href="quotes.html">Quotes</a> |
+    <a href="dictionary.html">Dictionary</a>
+  </nav>
+
+  <!-- Music controls -->
+  <div class="music-controls">
+    <audio id="bgMusic" loop muted>
+      <source src="eswatini.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+    <button onclick="document.getElementById('bgMusic').play()">▶ Play Music</button>
+    <button onclick="document.getElementById('bgMusic').pause()">⏸ Pause Music</button>
+    <label for="volumeControl">Volume:</label>
+    <input
+      type="range"
+      id="volumeControl"
+      min="0"
+      max="1"
+      step="0.01"
+      value="1"
+      onchange="document.getElementById('bgMusic').volume = this.value"
+    />
+  </div>
+
+  <div class="content">
+    <h2><u>Eswatini History</u></h2>
+    <p>
+      Eswatini, formerly known as Swaziland, is a small landlocked kingdom in Southern Africa with a rich history and a monarchy that dates back centuries. The Swazi people, who make up the majority of the population, have maintained a strong cultural identity through traditional governance, ceremonies, and social structures. Eswatini’s history reflects resilience in the face of colonial pressures, the preservation of customs, and adaptation to modern political realities.
+    </p>
+
+    <h3>I. Origins and Early Settlement (c. 1400–1700 AD)</h3>
+    <p>
+      The Swazi people trace their origins to Nguni-speaking groups who migrated southward during the early second millennium. They settled in the region now known as Eswatini, between present-day South Africa and Mozambique, occupying fertile valleys and grasslands. Early Swazi society was organized around clans and chiefdoms, practicing mixed farming, cattle herding, and hunting.
+    </p>
+    <p>
+      Clan systems governed social relations, with elders and chiefs exercising authority. Spiritual beliefs centered on ancestral worship and reverence for natural forces, shaping community cohesion and rituals.
+    </p>
+
+    <h3>II. Formation of the Swazi Kingdom (c. 1700–1800 AD)</h3>
+    <p>
+      Under the leadership of King Ngwane III in the 18th century, the Swazi people consolidated various clans into a centralized kingdom. Ngwane III established the royal capital and laid foundations for the monarchy. His successors expanded territorial control and strengthened the kingdom’s political institutions.
+    </p>
+    <p>
+      The Swazi military and social organization mirrored other Nguni models, emphasizing regiments (emabutfo) and age-based social structures. Cattle remained central to wealth, status, and social ceremonies.
+    </p>
+
+    <h3>III. Colonial Encounters and Resistance (1800–1900s)</h3>
+    <p>
+      During the 19th century, Eswatini faced pressures from Boer settlers, Zulu expansion, and British colonial interests. Despite incursions and territorial disputes, the Swazi monarchy negotiated treaties to maintain autonomy. The kingdom became a British protectorate in the early 20th century, preserving much of its traditional governance under indirect colonial rule.
+    </p>
+    <p>
+      Swazi leaders skillfully balanced colonial demands with cultural preservation, avoiding the direct conquest that affected many neighboring peoples.
+    </p>
+
+    <h3>IV. Cultural Identity and Social Structure</h3>
+    <p>
+      Swazi society is deeply rooted in tradition, with the monarchy playing a central role in social and spiritual life. Important cultural events such as the Umhlanga Reed Dance and the Incwala ceremony reinforce national unity and royal authority. Age regiments, clan ties, and ritual practices maintain social cohesion.
+    </p>
+    <p>
+      The Swazi language (siSwati) is widely spoken, and oral history preserves the kingdom’s narratives and values. Traditional crafts, music, and dance continue to flourish.
+    </p>
+
+    <h3>V. Path to Independence and Modern Era (1900–Present)</h3>
+    <p>
+      Eswatini gained independence from Britain in 1968, retaining the monarchy as head of state. Since then, the kingdom has maintained its unique blend of tradition and modern governance, with the king holding significant executive power alongside elected bodies.
+    </p>
+    <p>
+      While modern challenges such as economic development and health crises persist, Eswatini continues to celebrate and protect its cultural heritage, balancing tradition with globalization.
+    </p>
+
+    <h3>VI. Eswatini Today</h3>
+    <p>
+      Today, Eswatini is known for its vibrant cultural festivals, stable monarchy, and strong community values. The country attracts visitors to its ceremonies and natural beauty, serving as a living example of African tradition coexisting with contemporary life. The Swazi people continue to uphold customs that have defined their identity for centuries.
+    </p>
+
+    <h3>VII. Conclusion: Legacy and Continuity</h3>
+    <p>
+      Eswatini stands as a testament to the endurance of traditional African monarchy and culture. Its history of adaptation, resilience, and cultural pride ensures that the Swazi legacy remains a vital part of Southern Africa’s diverse heritage and identity.
+    </p>
+  </div>
+</body>
+</html>

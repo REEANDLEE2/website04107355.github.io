@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quotes - Southern African History</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fce2b6;
+      color: #3a2b1d;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #d87c3a;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    header h1 {
+      font-size: 24px;
+      color: #2c1a0f;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    nav {
+      background-color: #fddca8;
+      padding: 10px 0;
+      text-align: center;
+      border-bottom: 3px solid #d87c3a;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #3a2b1d;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #a14a00;
+    }
+
+    /* Spear animation */
+    .spear-container {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .spear {
+      width: 40px;
+      height: 120px;
+      background: url('spear.png') no-repeat center/contain;
+      animation: spearThrow 2s infinite ease-in-out;
+    }
+
+    /* Each spear starts at a different time for staggered effect */
+    .spear:nth-child(1) { animation-delay: 0s; }
+    .spear:nth-child(2) { animation-delay: 0.3s; }
+    .spear:nth-child(3) { animation-delay: 0.6s; }
+    .spear:nth-child(4) { animation-delay: 0.9s; }
+    .spear:nth-child(5) { animation-delay: 1.2s; }
+    .spear:nth-child(6) { animation-delay: 1.5s; }
+
+    @keyframes spearThrow {
+      0% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-30px) rotate(-15deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+
+    /* Buttons container */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      padding: 0 20px 40px;
+      max-width: 600px;
+      margin: 0 auto 40px auto;
+    }
+
+    .button {
+      display: block;
+      text-align: center;
+      padding: 20px;
+      border: 2px solid #3a2b1d;
+      background-color: #fddca8;
+      text-decoration: none;
+      color: #3a2b1d;
+      font-weight: bold;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      font-size: 18px;
+    }
+
+    .button:hover {
+      background-color: #f4b46a;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    footer {
+      background-color: #d87c3a;
+      color: #2c1a0f;
+      text-align: center;
+      padding: 20px;
+      border-top: 3px solid #3a2b1d;
+    }
+
+    footer a {
+      color: #2c1a0f;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">
+      <img src="him.png" alt="Website Logo" />
+    </a>
+    <h1><u>THE RICH HISTORY OF THE SOUTHERN AFRICANS</u></h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="articles.html">Articles</a> |
+    <a href="images.html">Images</a> |
+    <a href="books.html">Books</a> |
+    <a href="quotes.html">Quotes</a> |
+    <a href="dictionary.html">Dictionary</a>
+  </nav>
+
+  <!-- Spear animation row -->
+  <div class="spear-container">
+    <div class="spear"></div>
+    <div class="spear"></div>
+    <div class="spear"></div>
+    <div class="spear"></div>
+    <div class="spear"></div>
+    <div class="spear"></div>
+  </div>
+
+  <!-- Buttons for the 6 pages -->
+  <div class="container">
+    <a href="ndebele.html" class="button">Ndebele</a>
+    <a href="shona.html" class="button">Shona</a>
+    <a href="sesotho.html" class="button">Sesotho</a>
+    <a href="zulu.html" class="button">Zulu</a>
+    <a href="xhosa.html" class="button">Xhosa</a>
+    <a href="eswatini.html" class="button">Eswatini</a>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 The Rich History of the Southern Africans. All rights reserved.</p>
+    <p>
+      <a href="contact.html">Contact</a> |
+      <a href="about.html">About</a>
+    </p>
+  </footer>
+</body>
+</html>
+
+
+
+
+

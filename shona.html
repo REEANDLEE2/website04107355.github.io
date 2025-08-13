@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>The Shona People - History and Culture | Southern African Heritage</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fce2b6;
+      color: #3a2b1d;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #d87c3a;
+      padding: 15px;
+      text-align: center;
+      position: relative;
+      overflow: visible;
+    }
+
+    .egg-container {
+      position: relative;
+      width: 100px;
+      height: 120px;
+      margin: auto;
+      animation: crack 6s ease-in-out forwards;
+    }
+
+    .egg-shell {
+      width: 100px;
+      height: 120px;
+      background: radial-gradient(ellipse at center, #fff4dd 0%, #fddca8 100%);
+      border-radius: 50% 50% 45% 45% / 60% 60% 40% 40%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+      animation: splitShell 6s ease-in-out forwards;
+    }
+
+    .logo {
+      position: absolute;
+      top: 40px;
+      left: 25px;
+      width: 50px;
+      opacity: 0;
+      animation: logoPop 6s ease-in-out forwards;
+      z-index: 2;
+    }
+
+    @keyframes crack {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes splitShell {
+      0% { transform: rotate(0deg); }
+      50% { transform: rotate(10deg); }
+      100% { transform: translateY(-60px) rotate(20deg); opacity: 0; }
+    }
+
+    @keyframes logoPop {
+      0% { opacity: 0; transform: translateY(20px) scale(0.8); }
+      60% { opacity: 1; transform: translateY(-10px) scale(1.05); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    nav {
+      background-color: #fddca8;
+      padding: 10px 0;
+      text-align: center;
+      border-bottom: 3px solid #d87c3a;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #3a2b1d;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #a14a00;
+    }
+
+    /* Music controls style */
+    .music-controls {
+      text-align: center;
+      margin: 15px 0;
+    }
+
+    .music-controls button {
+      background-color: #d87c3a;
+      color: #fff;
+      border: none;
+      padding: 8px 15px;
+      margin: 0 5px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .music-controls button:hover {
+      background-color: #a14a00;
+    }
+
+    .music-controls label {
+      font-weight: bold;
+      color: #3a2b1d;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+
+    .music-controls input[type="range"] {
+      vertical-align: middle;
+      cursor: pointer;
+      margin-left: 5px;
+      width: 120px;
+    }
+
+    main.content {
+      position: relative;
+      padding: 30px 20px;
+      max-width: 800px;
+      margin: auto;
+      background-color: #fff4dd;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(58, 43, 29, 0.2);
+      overflow: hidden;
+    }
+
+    h2 {
+      text-align: center;
+      color: #3a2b1d;
+      font-size: 28px;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    .falling-spears {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .spear {
+      position: absolute;
+      width: 30px;
+      animation: fallSpear 5s linear infinite;
+      opacity: 0.9;
+    }
+
+    .spear:nth-child(1) { left: 5%; animation-delay: 0s; }
+    .spear:nth-child(2) { left: 15%; animation-delay: 1s; }
+    .spear:nth-child(3) { left: 25%; animation-delay: 2s; }
+    .spear:nth-child(4) { left: 35%; animation-delay: 0.5s; }
+    .spear:nth-child(5) { left: 45%; animation-delay: 1.2s; }
+    .spear:nth-child(6) { left: 55%; animation-delay: 2.5s; }
+    .spear:nth-child(7) { left: 65%; animation-delay: 1.7s; }
+    .spear:nth-child(8) { left: 75%; animation-delay: 0.3s; }
+    .spear:nth-child(9) { left: 85%; animation-delay: 2.1s; }
+    .spear:nth-child(10) { left: 95%; animation-delay: 1.1s; }
+
+    @keyframes fallSpear {
+      0% {
+        transform: translateY(-100px) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(1000px) rotate(180deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="egg-container">
+      <div class="egg-shell"></div>
+      <img class="logo" src="him.png" alt="Website Logo">
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="articles.html">Articles</a> |
+    <a href="images.html">Images</a> |
+    <a href="books.html">Books</a> |
+    <a href="quotes.html">Quotes</a> |
+    <a href="dictionary.html">Dictionary</a>
+  </nav>
+
+  <!-- Music controls -->
+  <div class="music-controls">
+    <audio id="bgMusic" loop>
+      <source src="shona.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <button onclick="document.getElementById('bgMusic').play()">▶ Play Music</button>
+    <button onclick="document.getElementById('bgMusic').pause()">⏸ Pause Music</button>
+    
+    <label for="volumeControl">Volume:</label>
+    <input 
+      type="range" 
+      id="volumeControl" 
+      min="0" 
+      max="1" 
+      step="0.01" 
+      value="1" 
+      onchange="document.getElementById('bgMusic').volume = this.value"
+    />
+  </div>
+
+  <main class="content">
+    <div class="falling-spears">
+      <img class="spear" src="spear.png" alt="Spear">
+      <img class="spear" src="spear.png" alt="Spear">
+      <img class="spear" src="spear.png" alt="Spear">
+      <img class="spear" src="spear.png" alt="Spear">
+      <img class="spear" src="spear.png" alt="Spear">
+      <img class="spear" src="spear.png" alt="Spear">
+      <img class="spear" src="spear.png" alt="Spear">
+      <img class="spear" src="spear.png" alt="Spear">
+      <img class="spear" src="spear.png" alt="Spear">
+      <img class="spear" src="spear.png" alt="Spear">
+    </div>
+    <h2 style="text-align:center;"><u>Shona History</u></h2>
+    <p>The Shona people make up the largest ethnic community in Zimbabwe and comprise over 70% of the total population. They pride themselves on an immense cultural heritage, rich spiritual life, and history stretching back over a millennium. At center stage in their historical narrative is the Kingdom of Great Zimbabwe, one of the most remarkable civilizations in precolonial Africa. From early Bantu migrations to cultural affiliations through the southern African plateau, the Shona's story is one of innovation, adaptation, and an enduring legacy.</p>
+
+    <h3 style="text-align:center;"><u>I. Origins and Early Settlement (c. 1000–1500 AD)</u></h3>
+    <p>The Shona people trace their ancestry to the Bantu migrations that started about 1000 BC. Due to a combination of climatic changes, population pressures, and the search for arable land, vast movements of people across Sub-Saharan Africa took place. In Zimbabwe today, Bantu-speaking groups began settlement after 1000 AD. The Shona trace their ancestry through the southern reaches of Buchwa, present-day Zimbabwe, into southern Mozambique and northern South Africa with their earliest settlers.</p>
+    <p>These early settlers brought with them ironworking, agriculture, livestock herding, and complex social organization. The highveld plateau between the Zambezi and Limpopo Rivers provided fertile land and a moderate climate for farming, forming the basis for permanent settlements that later evolved into more complex communities.</p>
+    <p>Early Shona communities were generally small clan-centered settlements located in fertile plains near water sources. They grew millet and sorghum, later cultivating maize for surplus food. Cattle grazing acted as both a food source and a symbol of wealth in socio-political rituals such as marriage. The use of iron tools enhanced agricultural productivity, and villages gradually developed into towns with leaders—often elders or rainmakers—holding centralized authority, laying the groundwork for states such as Great Zimbabwe.</p>
+
+    <h3 style="text-align:center;"><u>II. Rise of Great Zimbabwe (c. 1100–1450 AD)</u></h3>
+    <p>Great Zimbabwe is the monument to Shona civilization par excellence. Located in southeastern Zimbabwe, it was built of local granite, with stone walls up to 11 meters high constructed without mortar. The name Zimbabwe comes from the Shona phrase <i>Dzimba dza mabwe</i>, meaning "houses of stone."</p>
+    <p>The site comprises the Hill Complex, the Great Enclosure, and the Valley Ruins. At its height, Great Zimbabwe supported a population of up to 20,000, making it one of the largest cities in precolonial sub-Saharan Africa.</p>
+    <p>Its wealth came from agriculture, cattle keeping, and controlling trade routes that exported gold and ivory to the Indian Ocean coast. The trading port of Sofala (in present-day Mozambique) linked the kingdom to Swahili traders and global networks, as evidenced by Chinese porcelain, Persian glass, and Indian textiles found on-site. The kingdom was ruled by the Mambo, a monarch with both secular and spiritual authority, guided by spirit mediums (<i>svikiro</i>) who communicated with ancestral spirits (<i>mhondoro</i>).</p>
+
+    <h3 style="text-align:center;"><u>III. Fragmentation and Successor States (c. 1450–1800 AD)</u></h3>
+    <p>By the mid-15th century, Great Zimbabwe declined due to environmental degradation, overpopulation, resource depletion, and shifting trade routes. Successor states such as the Mutapa Kingdom and the Rozvi Empire carried forward Shona traditions, extending political and cultural influence across southern Africa.</p>
+
+    <h3 style="text-align:center;"><u>IV. Cultural Identity and Social Structure</u></h3>
+    <p>Shona society is organized around clans, each identified by a totem (<i>mutupo</i>) that governs marriage rules and identity. Spiritual life revolves around Mwari (the supreme being), the <i>vadzimu</i> (ancestors), and the <i>svikiro</i> (spirit mediums). The Shona are renowned for stone sculpture and <i>mbira</i> music, which remain vital cultural expressions.</p>
+
+    <h3 style="text-align:center;"><u>V. Colonial Encounters (1800s–1980)</u></h3>
+    <p>The 19th and 20th centuries brought colonial invasion, land dispossession, and cultural suppression. Resistance emerged in the First Chimurenga (1896–97) led by Nehanda and Kaguvi. Shona cultural survival relied on adaptation, underground practices, and eventual revival in nationalist movements.</p>
+
+    <h3 style="text-align:center;"><u>VI. The Nationalist Movement and Independence (1900–1980)</u></h3>
+    <p>During the 1960s and 70s, the Second Chimurenga guerrilla war against colonial rule drew on Shona traditions and symbols. Zimbabwe achieved independence in 1980 under Robert Mugabe, with Shona language and culture taking a central place in the new nation’s identity.</p>
+
+    <h3 style="text-align:center;"><u>VII. Shona Society Today</u></h3>
+    <p>The Shona language and culture remain vibrant, with dialects standardized and celebrated worldwide. Urbanization, economic challenges, and migration shape modern Shona life, but music, sculpture, and ancestral traditions continue to flourish.</p>
+
+    <h3 style="text-align:center;"><u>VIII. Conclusion: Legacy and Continuity</u></h3>
+    <p>The Shona represent a civilization of resilience, cultural richness, and enduring spiritual traditions. From monumental stone cities to global artistic recognition, the Shona legacy stands as a cornerstone of Zimbabwean identity and African heritage.</p>
+  </main>
+
+  <footer style="background-color: #d87c3a; color: #2c1a0f; text-align: center; padding: 20px; border-top: 3px solid #3a2b1d;">
+    <p>&copy; 2025 The Rich History of the Southern Africans. All rights reserved.</p>
+    <p>
+      <a href="contact.html" style="color: #2c1a0f; text-decoration: none; font-weight: bold;">Contact</a> |
+      <a href="about.html" style="color: #2c1a0f; text-decoration: none; font-weight: bold;">Student Number : <b>40107355</b></a>
+    </p>
+  </footer>
+</body>
+</html>
+
+

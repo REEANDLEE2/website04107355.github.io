@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quotes - Southern African History</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fce2b6;
+            color: #3a2b1d;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #d87c3a;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        header img {
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        header h1 {
+            font-size: 24px;
+            color: #2c1a0f;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        nav {
+            background-color: #fddca8;
+            padding: 10px 0;
+            text-align: center;
+            border-bottom: 3px solid #d87c3a;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #3a2b1d;
+            font-weight: bold;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 30px 0 10px;
+            color: #3a2b1d;
+            font-size: 28px;
+        }
+
+        p {
+            text-align: center;
+            padding: 0 20px 40px;
+        }
+
+        /* Spear animation */
+        .spear-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .spear {
+            width: 40px;
+            height: 120px;
+            background: url('spear.png') no-repeat center/contain;
+            animation: spearThrow 2s infinite ease-in-out;
+        }
+
+        /* Each spear starts at a different time for staggered effect */
+        .spear:nth-child(1) { animation-delay: 0s; }
+        .spear:nth-child(2) { animation-delay: 0.3s; }
+        .spear:nth-child(3) { animation-delay: 0.6s; }
+        .spear:nth-child(4) { animation-delay: 0.9s; }
+        .spear:nth-child(5) { animation-delay: 1.2s; }
+        .spear:nth-child(6) { animation-delay: 1.5s; }
+
+        @keyframes spearThrow {
+            0% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(-15deg); }
+            100% { transform: translateY(0) rotate(0deg); }
+        }
+
+        footer {
+            background-color: #d87c3a;
+            color: #2c1a0f;
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid #3a2b1d;
+        }
+
+        footer a {
+            color: #2c1a0f;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="him.png" alt="Website Logo">
+        </a>
+        <h1><u>THE RICH HISTORY OF THE SOUTHERN AFRICANS</u></h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="articles.html">Articles</a> |
+        <a href="images.html">Images</a> |
+        <a href="books.html">Books</a> |
+        <a href="quotes.html">Quotes</a> |
+        <a href="dictionary.html">Dictionary</a>
+    </nav>
+
+    <!-- Spear animation row -->
+    <div class="spear-container">
+        <div class="spear"></div>
+        <div class="spear"></div>
+        <div class="spear"></div>
+        <div class="spear"></div>
+        <div class="spear"></div>
+        <div class="spear"></div>
+    </div>
+
+    <h2>Inspirational Quotes</h2>
+    <p>A selection of quotes from historical figures and leaders of Southern Africa.</p>
+
+    <footer>
+        <p>&copy; 2025 The Rich History of the Southern Africans. All rights reserved.</p>
+        <p>
+            <a href="contact.html">Contact</a> |
+            <a href="about.html">About</a>
+        </p>
+    </footer>
+</body>
+</html>

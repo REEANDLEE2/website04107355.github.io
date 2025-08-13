@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Books - Southern African History</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fce2b6; /* from first page */
+      color: #3a2b1d; /* from first page */
+    }
+
+    header {
+      background-color: #d87c3a; /* from first page */
+      color: #2c1a0f; /* from first page */
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    header h1 {
+      font-size: 1.6em;
+      margin: 0;
+      font-weight: bold;
+      text-decoration: underline;
+      color: #2c1a0f; /* from first page */
+    }
+
+    nav {
+      background-color: #fddca8; /* from first page */
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+      font-weight: bold;
+      border-bottom: 3px solid #d87c3a; /* from first page */
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #3a2b1d; /* from first page */
+    }
+
+    .spear-content {
+      position: relative;
+      padding: 40px 20px;
+    }
+
+    .spear-content::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('spear.png'); /* optional spear image */
+      background-repeat: repeat;
+      background-size: 40px;
+      opacity: 0.05;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .spear-content * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .section-header h2 {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #3a2b1d; /* from first page */
+    }
+
+    .section-header p {
+      font-size: 1.1em;
+      color: #5c3c1c; /* from first page */
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-box {
+      background-color: #fce2b6; /* lighter background like first page content */
+      border: 2px solid #3a2b1d; /* from first page */
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      color: #3a2b1d; /* from first page */
+    }
+
+    .section-box h3 {
+      margin-bottom: 15px;
+      color: #5c3c1c; /* from first page */
+    }
+
+    .section-box a {
+      display: block;
+      margin: 6px 0;
+      color: #3a2b1d; /* from first page */
+      font-weight: bold;
+      text-decoration: none;
+      padding: 6px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+
+    .section-box a:hover {
+      background-color: #fddca8; /* nav color from first page */
+    }
+
+    footer {
+      background-color: #d87c3a; /* from first page */
+      color: #2c1a0f; /* from first page */
+      text-align: center;
+      padding: 20px;
+      border-top: 3px solid #3a2b1d; /* from first page */
+      position: relative;
+      z-index: 2;
+    }
+
+    footer a {
+      color: #2c1a0f; /* from first page */
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="him.png" alt="Africa Icon" />
+    <h1>THE RICH HISTORY OF THE SOUTHERN AFRICANS</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="articles.html">Articles</a> |
+    <a href="images.html">Images</a> |
+    <a href="books.html">Books</a> |
+    <a href="quotes.html">Quotes</a> |
+    <a href="dictionary.html">Dictionary</a>
+  </nav>
+
+  <div class="spear-content">
+    <div class="section-header">
+      <h2>Historical Books</h2>
+      <p>Discover books exploring the stories and lives of Southern African people and cultures.</p>
+      <p style="font-family:hand-crafted;"><span style="color:red;">Disclaimer : These links lead to external websites and are not affiliated with this page.</span></p>
+    </div>
+
+    <div class="grid-container">
+
+      <div class="section-box">
+        <h3>Ndebele</h3>
+        <a href="https://books.google.com.au/books?id=pF07-3a_8HEC&lpg=PP4&pg=PP4#v=onepage&q&f=false1" target="_blank">Ndebele Nation: Reflections on Hegemony</a>
+        <a href="https://www.amazon.com/gp/product/0500283877/ref=x_gr_bb_amazon?ie=UTF8&tag=x_gr_bb_amazon-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=0500283877&SubscriptionId=1MGPYB6YW3HWK55XCGG2" target="_blank">Art and Identity of the Ndebele</a>
+        <a href="https://www.google.com/aclk?sa=l&ai=DChsSEwjc0o_Zm8-OAxVwzzwCHeaJB9EYACICCAEQBRoCc2Y&co=1&ase=2&gclid=Cj0KCQjwyvfDBhDYARIsAItzbZFKbLAQyWTXokqfKXthX_ecqYYE67YOOtLocgF7fk2W9xIVfsztoC4aAlcyEALw_wcB&category=acrcp_v1_53&sig=AOD64_2ypgfSCSCty_IifPPo5xV_EmFTdg&ctype=5&q=&nis=4&ved=2ahUKEwip9ovZm8-OAxXRRmwGHSpGGwUQ9aACKAB6BAgEEBQ&adurl=" target="_blank">Voices from Ndebele History</a>
+      </div>
+
+      <div class="section-box">
+        <h3>Shona</h3>
+        <a href="https://www.amazon.com.au/Shona-Zimbabwe-900-1850-Outline-History/dp/0841906246" target="_blank">The Shona and Zimbabwe</a>
+        <a href="https://www.amazon.com/Spirits-Powers-Analysis-Shona-Cosmology/dp/0195701763" target="_blank">Shona Cosmology and Belief</a>
+        <a href="https://www.amazon.ie/HISTORY-GREAT-ZIMBABWE-Ancient-African/dp/B0DT9R8GJN" target="_blank">Great Zimbabwe: Past and Present</a>
+      </div>
+
+      <div class="section-box">
+        <h3>Sesotho</h3>
+        <a href="https://brill.com/display/title/15952?language=en&srsltid=AfmBOoq7UtI_GIOOtfL9BVqYXqnqio5HVbAsms4vgFBTxVvgMKQZIy95" target="_blank">Basotho Heritage</a>
+        <a href="https://www.loot.co.za/product/kings-of-lesotho/kfmj-1321-g350?srsltid=AfmBOoqt0PXzFK-_3e4SM9wIz4vWN2SD6GwLLElws8PU9OA-BOxp0ZX4">King Moshoeshoe and the Nation</a>
+        <a href="https://www.amazon.com/Lesotho-Visit-Places-Peoples-World/dp/0791000974" target="_blank">Lesotho: Land and People</a>
+      </div>
+
+      <div class="section-box">
+        <h3>Zulu</h3>
+        <a href="https://www.amazon.com.au/Shaka-Zulu-Rise-Empire/dp/0947898999" target="_blank">Shaka Zulu: The Rise of a King</a>
+        <a href="https://www.amazon.com/Zulu-Kingdom-African-Civilizations/dp/0531202860" target="_blank">Zulu Kingdom and Empire</a>
+        <a href="https://www.amazon.com.au/Zulus-Caroline-Gall/dp/1903854539" target="_blank">Warriors of the Zulu Nation</a>
+      </div>
+
+      <div class="section-box">
+        <h3>Xhosa</h3>
+        <a href="https://www.amazon.com.au/Peires-House-Phalo-cloth/dp/0520046633" target="_blank">The House of Phalo</a>
+        <a href="https://www.amazon.com/Xhosa-Oral-Poetry-Tadition-Cambridge/dp/0521104785" target="_blank">Xhosa Oral Poetry</a>
+        <a href="https://cap-press.com/books/isbn/9780890890219/Xhosa-Beer-Drinking-Rituals?srsltid=AfmBOorzCdqydLUzz1drhvCE38x1CFjaVTNTKPA1-apryxKs7n_4N31b" target="_blank">Rites of the Xhosa People</a>
+      </div>
+
+      <div class="section-box">
+        <h3>Eswatini</h3>
+        <a href="https://www.amazon.com.au/Swazi-South-African-Kingdom/dp/B000NUS3II" target="_blank">Swazi Royal Traditions</a>
+        <a href="https://africanbookscollective.com/books/the-kingdom-of-eswatini/" target="_blank">Eswatini: Land of the Swazi</a>
+        <a href="https://www.amazon.com.au/Brief-History-Eswatini-Around-World-ebook/dp/B0DXCRGGHQ" target="_blank">Voices of Eswatini</a>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 The Rich History of the Southern Africans. All rights reserved.</p>
+    <p>
+      <a href="contact.html">Contact</a> |
+      <a href="about.html">Student Number : <b>40107355</b></a> |
+      <a href="Refferences.html">References</a>
+    </p>
+  </footer>
+
+</body>
+</html>
+
+
+
